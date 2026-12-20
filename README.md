@@ -22,4 +22,6 @@ Run `go run ./cmd/starsling` for the full workspace. Live data uses Python worke
 
 ## History and license
 
-This release derives from the February–April 2026 local starSling baseline. It preserves author names and source commit dates. The standalone repository contains filtered history with new commit IDs and uses the original [BSD 3-Clause license](LICENSE).
+This release derives from the February–April 2026 local starSling baseline. It preserves author names and source commit dates. The standalone repository contains filtered history with new commit IDs.
+
+This version is available under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). It excludes Anthropic and related parties as defined in Section 2. Earlier versions remain under the BSD 3-Clause license.

@@ -19,7 +19,7 @@
 
 ## Licensing
 
-- The repository is released under `BSD-3-Clause`; see `LICENSE`.
+- The repository is released under `MITNC-1.0`; see `LICENSE`.
 - By submitting a contribution, you agree that your changes may be distributed under the same license.
 
 ## Development Notes
